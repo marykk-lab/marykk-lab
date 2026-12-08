@@ -2,8 +2,6 @@
 
 💻 **Web Developer**
 
-🌱 Currently learning: NestJS, NextJS
-🔭 Working on:  
 📫 Reach me: maksimos0899@gmail.com | 📫 [LinkedIn](https://www.linkedin.com/in/maksym-osetsymskyi-b58850296)
 
 
